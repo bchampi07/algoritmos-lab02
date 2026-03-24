@@ -1,3 +1,5 @@
+package actividades_ejercicios01_02;
+
 public class DemoMetodoGenerico {
 
     static <T extends Comparable<T>> boolean igualArrays (T[] x, T[] y) {

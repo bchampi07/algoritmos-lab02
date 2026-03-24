@@ -1,3 +1,5 @@
+package actividades_ejercicios01_02;
+
 //TIP To <b>Run</b> code, press <shortcut actionId="Run"/> or
 // click the <icon src="AllIcons.Actions.Execute"/> icon in the gutter.
 public class Main {
@@ -16,7 +18,7 @@ public class Main {
         bolsaCho.add(new Chocolatina("ferrero"));
         bolsaCho.add(new Chocolatina("Sublime"));
 
-        System.out.println("Bolsa de chocolatinas");
+        System.out.println("actividades_ejercicios01_02.Bolsa de chocolatinas");
         mostrarBolsa(bolsaCho);
 
         Bolsa<Golosina> bolsaGo = new Bolsa<>(3);
@@ -25,7 +27,7 @@ public class Main {
         bolsaGo.add(new Golosina("Chupetin",6));
         bolsaGo.add(new Golosina("Caramelo",4));
 
-        System.out.println("Bolsa de golosinas");
+        System.out.println("actividades_ejercicios01_02.Bolsa de golosinas");
         mostrarBolsa(bolsaGo);
     }
 }

@@ -1,3 +1,5 @@
+package actividades_ejercicios01_02;
+
 public class Chocolatina {
     private String marca;
 

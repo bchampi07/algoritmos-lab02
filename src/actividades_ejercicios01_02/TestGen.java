@@ -1,3 +1,5 @@
+package actividades_ejercicios01_02;
+
 public class TestGen {
 
     public static <T> boolean exist(T[] arreglo, T elemento) {
@@ -21,7 +23,7 @@ public class TestGen {
         System.out.println(exist(w,34));
         // System.out.println(exist(w,"salas"));
 
-        Chocolatina [] chocolates = {
+        Chocolatina[] chocolates = {
                 new Chocolatina("Milka"),
                 new Chocolatina("Sublime"),
                 new Chocolatina("Princesa"),
